@@ -1,0 +1,52 @@
+{
+  "title": "成长罗盘 · 家庭目标管理原型",
+  "organized_on": "2026-11-01",
+  "source_directory": "D:\\ProjectCenter\\Codex_working\\2026-10-09\\wo\\work\\growth-compass",
+  "sites_project_id": "appgprj_6ac8b77ff5cc81919faca4d06be977f8",
+  "sites_latest_saved_version": 1,
+  "baseline_commit": "9e7e8c9514581cffe2081a960afcd25d860526ec",
+  "live_url": "https://family-growth-compass-wo.nutty-gnome-9165.chatgpt.site",
+  "source_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "fe29cd162da52146f412c821488229bfefee0a1d041f186d4b5274a019d515fc",
+      "bytes": 33
+    },
+    {
+      "path": ".openai/hosting.json",
+      "sha256": "d56dffca761a26498e0b152bf1ce63b53805d3ae9c5679fab54a5e8d0a933d00",
+      "bytes": 112
+    },
+    {
+      "path": "dist/app.js",
+      "sha256": "23d4c3b5a6d224c27e847e3f84f44f32b899e86bbec03041206214de7e21457f",
+      "bytes": 43851
+    },
+    {
+      "path": "dist/index.html",
+      "sha256": "991bdbee3520bab5535e3b6785ad78e24eb84f676c972219ab6287fcb200676b",
+      "bytes": 2992
+    },
+    {
+      "path": "dist/styles.css",
+      "sha256": "55158468fad08e9278d77241d915ea22304ed2fce789701d6151ec9378e0fb76",
+      "bytes": 22628
+    },
+    {
+      "path": "final-polish.py",
+      "sha256": "eea83cdcde0e11dcc1e567cb3e0993a9fc0eadfb16b8393e368ad94652c216b5",
+      "bytes": 577
+    },
+    {
+      "path": "improve-prototype.py",
+      "sha256": "be57714318218b7ab519330fa2cf7b67f8804e8719b50f74f27ad1509d723e1c",
+      "bytes": 3502
+    },
+    {
+      "path": "server.cjs",
+      "sha256": "3adcc0001ce5badbcf713854a23f6114d80e4c9dc3cd8b1324594b8a69a476ff",
+      "bytes": 846
+    }
+  ],
+  "scope": "独立本地副本；保留完整 Git 历史；线上站点未修改；未迁移浏览器用户数据。"
+}

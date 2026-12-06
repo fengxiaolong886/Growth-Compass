@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#254c45">
+  <meta name="description" content="家庭成长目标管理交互原型：长期方向、中期里程碑、短期目标和阶段复盘。">
+  <title>成长罗盘 · 家庭目标管理</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#overview" data-page="overview" aria-label="成长罗盘首页"><span class="brand-symbol">✳</span><span>成长罗盘<small>GROWTH COMPASS</small></span></a>
+    <div class="space-label">我们的家庭</div>
+    <nav class="navigation" aria-label="主导航">
+      <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span>家庭总览</button>
+      <button class="nav-item" data-page="map"><span class="nav-icon">⌘</span>目标地图</button>
+      <button class="nav-item" data-page="reviews"><span class="nav-icon">◷</span>阶段复盘</button>
+      <button class="nav-item" data-page="evidence"><span class="nav-icon">▤</span>成长证据</button>
+    </nav>
+    <div class="side-divider"></div>
+    <div class="space-label">孩子的成长空间</div>
+    <div class="child-nav">
+      <button data-child="son" class="child-item"><span class="avatar son">子</span><span>儿子<small>小学六年级</small></span><span class="child-arrow">↗</span></button>
+      <button data-child="daughter" class="child-item"><span class="avatar daughter">女</span><span>女儿<small>小学四年级</small></span><span class="child-arrow">↗</span></button>
+    </div>
+    <div class="side-note"><span class="small-compass">✳</span><p>每一阶段的选择，<br>都能找到长期的方向。</p><small>目标可以调整，成长值得被记录。</small></div>
+    <div class="side-bottom"><span class="demo-dot"></span>交互原型 · 示例家庭<button id="reset-demo" aria-label="重置示例数据" title="重置示例数据">↺</button></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="breadcrumb">家庭空间 <span>/</span> <strong id="breadcrumb-current">家庭总览</strong></div><div class="top-actions"><span class="prototype-badge">示例数据</span><span class="today">2026 年 10 月 9 日</span><span class="parent-avatar">家</span></div></header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="footer"><span>成长罗盘 / 目标 · 行动 · 证据 · 调整</span><span>原型中的人物、目标和评估均为示例</span></footer>
+  </div>
+  <div id="overlay" class="overlay" hidden></div>
+  <aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden></aside>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
